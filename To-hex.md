@@ -13,7 +13,7 @@ The `toHex` function returns a string representing the hexadecimal color corresp
 ## Example usage
 
 ```typescript
-import toHex from 'your-utils';
+import toHex from 'bme-utils';
 
 const r = 255;
 const g = 0;
