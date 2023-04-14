@@ -13,7 +13,7 @@ The `blendColors` function returns an object containing the blended RGB values `
 ## Example usage
 
 ```typescript
-import blendColors from 'your-utils';
+import blendColors from 'bme-utils';
 
 const color1 = { r: 255, g: 255, b: 255 };
 const color2 = { r: 0, g: 0, b: 0 };
