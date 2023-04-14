@@ -11,7 +11,7 @@ The `extractRgb` function returns an object containing the extracted RGB values 
 ## Example usage
 
 ```typescript
-import extractRgb from 'your-utils';
+import extractRgb from 'bme-utils';
 
 const rgbaString = 'rgba(255, 0, 0, 0.5)';
 const rgbString = 'rgb(255, 0, 0)';
